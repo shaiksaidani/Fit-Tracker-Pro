@@ -1,0 +1,91 @@
+/* Page background */
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+padding:0;
+background:#f4f6f8;
+}
+
+
+/* Step 2 Header Menu */
+
+header{
+background:#1f7a63;
+color:white;
+padding:15px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+
+/* Website Title */
+
+header h1{
+margin:0;
+font-size:26px;
+}
+
+
+/* Navigation Menu */
+
+nav a{
+color:white;
+text-decoration:none;
+margin:10px;
+font-size:16px;
+font-weight:bold;
+}
+
+
+/* Hover Effect */
+
+nav a:hover{
+color:#ffd166;
+}
+
+
+/* Page Content Container */
+
+.container{
+padding:30px;
+}
+
+
+/* Cards */
+
+.card{
+background:white;
+padding:20px;
+margin:15px 0;
+border-radius:10px;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+
+/* Card Title */
+
+.card h3{
+margin-top:0;
+}
+
+
+/* Buttons */
+
+button{
+background:#1f7a63;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:6px;
+cursor:pointer;
+font-size:16px;
+}
+
+
+/* Button Hover */
+
+button:hover{
+background:#155c49;
+}

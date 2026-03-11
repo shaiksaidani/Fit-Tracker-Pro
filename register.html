@@ -1,0 +1,35 @@
+// Register Function
+
+function registerUser() {
+
+let name = document.getElementById("name").value;
+let email = document.getElementById("email").value;
+let password = document.getElementById("password").value;
+
+
+// Check if fields are empty
+
+if(name === "" || email === "" || password === ""){
+
+alert("Please fill all fields!");
+
+return;
+
+}
+
+
+// Save user in browser storage
+
+localStorage.setItem("fitzone_name", name);
+localStorage.setItem("fitzone_email", email);
+localStorage.setItem("fitzone_password", password);
+
+
+alert("Registration Successful! 🎉");
+
+
+// Go to login page
+
+window.location.href = "login.html";
+
+}
